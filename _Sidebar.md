@@ -2,12 +2,12 @@
 * [Getting Started](https://github.com/lulab/training/wiki/Home)
 * [cnode](https://github.com/lulab/training/wiki/cnode)
 
-- Tips
-    - Setup
+#### Tips
+    - **Setup**
         - [Setup_cxp](https://github.com/lulab/training/wiki/setup_chenxupeng)
         - [Setup_xlc](https://github.com/lulab/training/wiki/setup_xulongchen)
 
-    - Linux
+    - **Linux**
         - [Linux_cxp](https://github.com/lulab/training/wiki/linux_chenxupeng)
         - [Linux_xlc](https://github.com/lulab/training/wiki/linux_xulongchen)
 
