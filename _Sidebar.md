@@ -4,7 +4,7 @@
 
 #### Tips
 - Setup
-* [Setup_cxp](https://github.com/lulab/training/wiki/setup_chenxupeng)
+** [Setup_cxp](https://github.com/lulab/training/wiki/setup_chenxupeng)
 * [Setup_xlc](https://github.com/lulab/training/wiki/setup_xulongchen)
 
 **Linux**
